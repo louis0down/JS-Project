@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recherche de films</title>
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Cinéma du village</h1>
+    <nav aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="search.html">Rechercher</a>
+    </nav>
+  </header>
+
+  <main>
+    <form role="search" aria-label="Rechercher un film">
+      <label for="search-input">Rechercher un film</label>
+      <input
+        id="search-input"
+        type="search"
+        name="q"
+        placeholder="Exemple : Inception"
+        autocomplete="off"
+      >
+    </form>
+
+    <p id="search-status" aria-live="polite"></p>
+    <ul id="results" class="movie-grid"></ul>
+
+    <button id="load-more" type="button" hidden>
+      Charger plus de résultats
+    </button>
+  </main>
+
+  <script type="module" src="JS/search.js"></script>
+</body>
+</html>
