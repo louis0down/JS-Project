@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cinéma du village</title>
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Cinéma du village</h1>
+    <nav aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="search.html">Rechercher</a>
+    </nav>
+  </header>
+
+  <main>
+    <section aria-labelledby="trending-title">
+      <h2 id="trending-title">Films à l’affiche</h2>
+      <ul id="movie-list" class="movie-grid"></ul>
+
+      <button id="load-more" type="button">
+        Charger plus de films
+      </button>
+    </section>
+  </main>
+
+  <script type="module" src="JS/index.js"></script>
+</body>
+</html>
